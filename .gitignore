@@ -1,0 +1,5 @@
+node_modules/
+gen-qr.js
+package.json
+package-lock.json
+.image-slots.state.json
